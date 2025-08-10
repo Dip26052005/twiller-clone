@@ -1,0 +1,110 @@
+{
+  "welcome": "欢迎来到 Twiller",
+  "login": "登录",
+  "signup": "注册",
+  "email": "电子邮件",
+  "password": "密码",
+  "selectLanguage": "选择语言",
+  "verifyEmail": "验证邮箱",
+  "verifyPhone": "验证手机",
+  "sendOtp": "发送验证码",
+  "verifyOtp": "验证验证码",
+  "cancel": "取消",
+  "otpSent": "验证码已发送",
+  "newPassword": "输入新密码",
+  "generateRandomPassword": "生成随机密码",
+  "confirm": "确认",
+  "languageSwitched": "语言切换成功",
+
+  
+
+  "home": {
+    "welcomeUser": "欢迎, {{user}}!",
+    "logout": "退出登录",
+    "feed": "首页",
+    "explore": "探索",
+    "notifications": "通知",
+    "messages": "消息",
+    "lists": "列表",
+    "bookmarks": "书签",
+    "profile": "个人资料",
+    "more": "更多"
+  },
+
+  "sidebar": {
+    "home": "首页",
+    "explore": "探索",
+    "chatbot": "BumbleBot",
+    "notifications": "通知",
+    "messages": "消息",
+    "bookmarks": "书签",
+    "lists": "列表",
+    "profile": "个人资料",
+    "more": "更多",
+    "tweet": "发推",
+    "addAccount": "添加已有账户",
+    "logout": "退出登录"
+  },
+
+  "explore": {
+    "title": "欢迎来到探索页面"
+  },
+  "notification": {
+    "title": "欢迎来到通知页面"
+  },
+  "messages": {
+    "title": "欢迎来到消息页面"
+  },
+  "lists": {
+    "title": "欢迎来到列表页面"
+  },
+  "bookmark": {
+    "title": "欢迎来到书签页面"
+  },
+  "more": {
+    "title": "欢迎来到更多页面"
+  },
+  "widgets": {
+    "searchPlaceholder": "搜索 Twitter",
+    "whatsHappening": "正在发生什么"
+  },
+  "mainprofile": {
+    "back": "返回",
+    "tweets": "推文",
+    "editProfile": "编辑资料",
+    "bio": "简介",
+    "location": "位置",
+    "website": "网站",
+    "uploadCover": "上传封面图片",
+    "uploadProfile": "上传头像"
+  },
+  "editProfile": {
+    "edit": "编辑",
+    "editDob": "编辑出生日期",
+    "editDobHint": "此信息只能更改几次。请确保输入使用者的真实年龄。",
+    "editProfile": "编辑资料",
+    "save": "保存",
+    "name": "姓名",
+    "bio": "简介",
+    "location": "位置",
+    "website": "网站",
+    "birthdate": "出生日期",
+    "addDob": "添加出生日期",
+    "switchProfessional": "切换为专业账号"
+  },
+  "profilePage": {
+    "title": "你的个人资料"
+  },
+  "post": {
+    "comment": "评论",
+    "retweet": "转发",
+    "like": "喜欢",
+    "share": "分享"
+  },
+  "tweetbox": {
+    "placeholder": "发生了什么？",
+    "uploading": "正在上传图片",
+    "uploaded": "图片上传成功",
+    "postButton": "发推"
+  }
+}

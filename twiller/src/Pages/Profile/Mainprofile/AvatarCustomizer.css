@@ -1,0 +1,363 @@
+/*
+  ========================================
+  1. Root Variables & Base Styles
+  ========================================
+*/
+ 
+:root {
+  --primary-color: #5d5dff;
+  --primary-dark: #4b4bb2;
+  --secondary-color: #f0f2f5;
+  --text-color: #333;
+  --text-color-light: #555;
+  --bg-color: #fff;
+  --border-radius: 12px;
+  --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --transition-speed: 0.2s ease-in-out;
+}
+ 
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+ 
+/*
+  ========================================
+  2. Main Layout & Structure
+  ========================================
+*/
+ 
+.avatar-customizer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+ 
+.avatar-customizer-container {
+  background-color: var(--bg-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  max-height: 800px;
+  overflow: hidden;
+}
+ 
+.avatar-customizer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid var(--secondary-color);
+  background-color: var(--bg-color);
+  z-index: 10;
+}
+ 
+.avatar-customizer-header h3 {
+  margin: 0;
+  color: var(--text-color);
+}
+ 
+.avatar-customizer-body {
+  display: flex;
+  flex-grow: 1;
+  padding: 30px;
+  gap: 30px;
+  overflow-y: auto;
+}
+ 
+/*
+  ========================================
+  3. Left Panel - Avatar Preview
+  ========================================
+*/
+ 
+.avatar-preview-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  flex: 1;
+  position: sticky;
+  top: 30px;
+  align-self: flex-start;
+  padding-bottom: 20px;
+}
+ 
+.MuiAvatar-root {
+  border: 4px solid var(--secondary-color);
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+ 
+.preview-actions {
+  display: flex;
+  gap: 10px;
+}
+ 
+.seed-input-group {
+  width: 100%;
+}
+ 
+/*
+  ========================================
+  4. Right Panel - Customization Options
+  ========================================
+*/
+ 
+.customization-options {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-right: 10px;
+}
+ 
+.option-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+ 
+.option-group label {
+  font-weight: 600;
+  color: var(--text-color-light);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+ 
+.option-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+ 
+/*
+  ========================================
+  5. UI Controls
+  ========================================
+*/
+ 
+.style-selector-container {
+  position: relative;
+}
+ 
+.selected-style {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid rgba(0, 0, 0, 0.23);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color var(--transition-speed);
+}
+ 
+.selected-style:hover {
+  border-color: var(--text-color);
+}
+ 
+.style-list-collapse {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-color);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-top: none;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  box-shadow: var(--box-shadow);
+  z-index: 20;
+  max-height: 400px;
+  overflow-y: auto;
+}
+ 
+.style-list-grid,
+.seeds-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 10px;
+  padding: 15px;
+}
+ 
+.seeds-list-grid {
+  grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+}
+ 
+.style-item,
+.seed-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color var(--transition-speed), border-color var(--transition-speed);
+  border: 2px solid transparent;
+}
+ 
+.seed-item {
+  padding: 8px;
+}
+ 
+.style-item:hover,
+.seed-item:hover {
+  background-color: var(--secondary-color);
+}
+ 
+.style-item.active,
+.seed-item.active {
+  border-color: var(--primary-color);
+  background-color: rgba(93, 93, 255, 0.1);
+}
+ 
+.style-item .MuiAvatar-root,
+.seed-item .MuiAvatar-root {
+  border: 1px solid var(--secondary-color);
+}
+ 
+.color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+ 
+.color-swatch {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--secondary-color);
+  cursor: pointer;
+  transition: border-color var(--transition-speed), transform var(--transition-speed);
+  position: relative;
+  padding: 0;
+}
+ 
+.color-swatch:hover,
+.color-swatch:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+ 
+.color-swatch.active {
+  border: 3px solid var(--primary-color);
+  transform: scale(1.1);
+  box-shadow: 0 0 8px rgba(93, 93, 255, 0.4);
+}
+ 
+.color-swatch.transparent {
+  background-color: #f5f5f5;
+  border-style: dashed;
+}
+ 
+.color-swatch.transparent::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 2px;
+  background-color: #aaa;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+ 
+/*
+  ========================================
+  6. MUI Overrides (Specific to this component)
+  ========================================
+*/
+ 
+.MuiButton-root {
+  text-transform: capitalize;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color var(--transition-speed), color var(--transition-speed), box-shadow var(--transition-speed);
+}
+ 
+.MuiButton-contained {
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  box-shadow: none;
+}
+ 
+.MuiButton-outlined {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+ 
+.MuiSlider-root {
+  color: var(--primary-color);
+}
+ 
+.MuiSwitch-colorPrimary.Mui-checked {
+  color: var(--primary-color);
+}
+ 
+.MuiSwitch-colorPrimary.Mui-checked + .MuiSwitch-track {
+  background-color: var(--primary-color) !important;
+}
+ 
+.close-button {
+  background-color: transparent !important;
+  color: var(--text-color) !important;
+  border-radius: 50% !important;
+  transition: background-color var(--transition-speed), transform var(--transition-speed), color var(--transition-speed);
+}
+ 
+.close-button:hover {
+ 
+  color: #d32f2f !important;
+  transform: rotate(90deg);
+}
+.avatar-customizer-footer {
+  padding: 20px 30px;
+  border-top: 1px solid var(--secondary-color);
+  display: flex;
+  justify-content: flex-end;
+  background-color: var(--bg-color);
+  z-index: 10;
+}
+ 
+/*
+  ========================================
+  7. Media Queries for Responsiveness
+  ========================================
+*/
+ 
+@media (max-width: 768px) {
+  .avatar-customizer-body {
+    flex-direction: column;
+    padding: 20px;
+    overflow-y: auto;
+  }
+  .avatar-preview-section {
+    position: static;
+    padding-bottom: 20px;
+  }
+  .avatar-customizer-container {
+    height: 100vh;
+    max-height: none;
+  }
+  .style-list-grid,
+  .seeds-list-grid {
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+  }
+}

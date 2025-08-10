@@ -1,0 +1,96 @@
+{
+  "welcome": "ट्विलर में आपका स्वागत है",
+  "login": "लॉगिन",
+  "signup": "साइन अप",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+
+  "home": {
+    "welcomeUser": "स्वागत है, {{user}}!",
+    "logout": "लॉग आउट",
+    "feed": "फ़ीड",
+    "explore": "एक्सप्लोर",
+    "notifications": "सूचनाएं",
+    "messages": "संदेश",
+    "lists": "सूचियाँ",
+    "bookmarks": "बुकमार्क",
+    "profile": "प्रोफ़ाइल",
+    "more": "अधिक"
+  },
+
+  "sidebar": {
+    "home": "होम",
+    "explore": "एक्सप्लोर",
+    "notifications": "सूचनाएं",
+    "messages": "संदेश",
+    "bookmarks": "बुकमार्क",
+    "lists": "सूचियाँ",
+    "profile": "प्रोफ़ाइल",
+    "more": "अधिक",
+    "tweet": "ट्वीट",
+    "addAccount": "मौजूदा खाता जोड़ें",
+    "logout": "लॉग आउट"
+  },
+
+  "explore": {
+    "title": "एक्सप्लोर पेज में आपका स्वागत है"
+  },
+  "notification": {
+    "title": "सूचनाओं के पेज में आपका स्वागत है"
+  },
+  "messages": {
+    "title": "संदेश पेज में आपका स्वागत है"
+  },
+  "lists": {
+    "title": "सूचियाँ पेज में आपका स्वागत है"
+  },
+  "bookmark": {
+    "title": "बुकमार्क पेज में आपका स्वागत है"
+  },
+  "more": {
+    "title": "अधिक पेज में आपका स्वागत है"
+  },
+  "widgets": {
+    "searchPlaceholder": "ट्विटर पर खोजें",
+    "whatsHappening": "क्या हो रहा है"
+  },
+  "mainprofile": {
+    "back": "वापस",
+    "tweets": "ट्वीट्स",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "bio": "बायो",
+    "location": "स्थान",
+    "website": "वेबसाइट",
+    "uploadCover": "कवर इमेज अपलोड करें",
+    "uploadProfile": "प्रोफ़ाइल इमेज अपलोड करें"
+  },
+  "editProfile": {
+    "edit": "संपादित करें",
+    "editDob": "जन्म तिथि संपादित करें",
+    "editDobHint": "इसे केवल कुछ बार बदला जा सकता है। सुनिश्चित करें कि आप सही उम्र दर्ज कर रहे हैं।",
+    "editProfile": "प्रोफ़ाइल संपादित करें",
+    "save": "सहेजें",
+    "name": "नाम",
+    "bio": "बायो",
+    "location": "स्थान",
+    "website": "वेबसाइट",
+    "birthdate": "जन्म तिथि",
+    "addDob": "अपनी जन्म तिथि जोड़ें",
+    "switchProfessional": "प्रोफेशनल में स्विच करें"
+  },
+  "profilePage": {
+    "title": "आपकी प्रोफ़ाइल"
+  },
+  "post": {
+    "comment": "टिप्पणी करें",
+    "retweet": "रीट्वीट करें",
+    "like": "पसंद करें",
+    "share": "साझा करें"
+  },
+  "tweetbox": {
+    "placeholder": "क्या हो रहा है?",
+    "uploading": "छवि अपलोड हो रही है",
+    "uploaded": "छवि अपलोड हो गई",
+    "postButton": "ट्वीट करें"
+  }
+}

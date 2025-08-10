@@ -1,0 +1,118 @@
+{
+  "welcome": "Bienvenue sur Twiller",
+  "login": "Connexion",
+  "signup": "S'inscrire",
+  "email": "E-mail",
+  "password": "Mot de passe",
+  "selectLanguage": "Sélectionner la langue",
+  "verifyEmail": "Vérifier l'e-mail",
+  "verifyPhone": "Vérifier le téléphone",
+  "sendOtp": "Envoyer le code OTP",
+  "verifyOtp": "Vérifier le code OTP",
+  "cancel": "Annuler",
+  "otpSent": "Le code OTP a été envoyé",
+  "newPassword": "Entrer un nouveau mot de passe",
+  "generateRandomPassword": "Générer un mot de passe aléatoire",
+  "confirm": "Confirmer",
+  "languageSwitched": "Langue changée avec succès",
+
+  "chatbot": {
+    "title": "BumbleBot",
+    "subtitle": "Votre assistant intelligent pour les tweets et plus encore !",
+    "loading": "BumbleAI réfléchit...",
+    "placeholder": "Posez-moi des questions sur les tendances tech, le sport, l'IA...",
+    "send": "Envoyer",
+    "noTweetsFound": "Hmm, je n'ai trouvé aucun tweet sur ce sujet. Essayez autre chose !",
+    "errorMessage": "Oups ! Une erreur est survenue lors de la récupération de la réponse. Veuillez réessayer."
+  },
+
+  "home": {
+    "welcomeUser": "Bienvenue, {{user}} !",
+    "logout": "Se déconnecter",
+    "feed": "Fil d’actualité",
+    "explore": "Explorer",
+    "notifications": "Notifications",
+    "messages": "Messages",
+    "lists": "Listes",
+    "bookmarks": "Signets",
+    "profile": "Profil",
+    "more": "Plus"
+  },
+
+  "sidebar": {
+    "home": "Accueil",
+    "explore": "Explorer",
+    "chatbot": "BumbleBot",
+    "notifications": "Notifications",
+    "messages": "Messages",
+    "bookmarks": "Signets",
+    "lists": "Listes",
+    "profile": "Profil",
+    "more": "Plus",
+    "tweet": "Tweeter",
+    "addAccount": "Ajouter un compte existant",
+    "logout": "Se déconnecter"
+  },
+
+  "explore": {
+    "title": "Bienvenue sur la page Explorer"
+  },
+  "notification": {
+    "title": "Bienvenue sur la page Notifications"
+  },
+  "messages": {
+    "title": "Bienvenue sur la page Messages"
+  },
+  "lists": {
+    "title": "Bienvenue sur la page Listes"
+  },
+  "bookmark": {
+    "title": "Bienvenue sur la page Signets"
+  },
+  "more": {
+    "title": "Bienvenue sur la page Plus"
+  },
+  "widgets": {
+    "searchPlaceholder": "Rechercher sur Twitter",
+    "whatsHappening": "Quoi de neuf"
+  },
+  "mainprofile": {
+    "back": "Retour",
+    "tweets": "Tweets",
+    "editProfile": "Modifier le profil",
+    "bio": "Bio",
+    "location": "Localisation",
+    "website": "Site web",
+    "uploadCover": "Téléverser l’image de couverture",
+    "uploadProfile": "Téléverser l’image de profil"
+  },
+  "editProfile": {
+    "edit": "Modifier",
+    "editDob": "Modifier la date de naissance",
+    "editDobHint": "Cela ne peut être modifié que quelques fois. Assurez-vous de saisir l’âge de la personne utilisant le compte.",
+    "editProfile": "Modifier le profil",
+    "save": "Enregistrer",
+    "name": "Nom",
+    "bio": "Bio",
+    "location": "Localisation",
+    "website": "Site web",
+    "birthdate": "Date de naissance",
+    "addDob": "Ajoutez votre date de naissance",
+    "switchProfessional": "Passer au compte professionnel"
+  },
+  "profilePage": {
+    "title": "Votre profil"
+  },
+  "post": {
+    "comment": "Commenter",
+    "retweet": "Retweeter",
+    "like": "J’aime",
+    "share": "Partager"
+  },
+  "tweetbox": {
+    "placeholder": "Quoi de neuf ?",
+    "uploading": "Téléversement de l’image...",
+    "uploaded": "Image téléversée",
+    "postButton": "Tweeter"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "welcome": "Welcome to Twiller",
+  "login": "Login",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  
+
+  "home": {
+    "welcomeUser": "Welcome, {{user}}!",
+    "logout": "Log Out",
+    "feed": "Feed",
+    "explore": "Explore",
+    "notifications": "Notifications",
+    "messages": "Messages",
+    "lists": "Lists",
+    "bookmarks": "Bookmarks",
+    "profile": "Profile",
+    "more": "More"
+  },
+
+  "sidebar": {
+    "home": "Home",
+    "explore": "Explore",
+    "notifications": "Notifications",
+    "messages": "Messages",
+    "bookmarks": "Bookmarks",
+    "lists": "Lists",
+    "profile": "Profile",
+    "more": "More",
+    "tweet": "Tweet",
+    "addAccount": "Add an existing account",
+    "logout": "Log out"
+  },
+
+  "explore": {
+    "title": "Welcome to Explore page"
+  },
+  "notification": {
+    "title": "Welcome to Notifications page"
+  },
+  "messages": {
+    "title": "Welcome to Messages page"
+  },
+  "lists": {
+    "title": "Welcome to Lists page"
+  },
+  "bookmark": {
+    "title": "Welcome to Bookmark page"
+  },
+  "more": {
+    "title": "Welcome to More page"
+  },
+  "widgets": {
+    "searchPlaceholder": "Search Twitter",
+    "whatsHappening": "What's Happening"
+  },
+  "mainprofile": {
+    "back": "Back",
+    "tweets": "Tweets",
+    "editProfile": "Edit Profile",
+    "bio": "Bio",
+    "location": "Location",
+    "website": "Website",
+    "uploadCover": "Upload Cover Image",
+    "uploadProfile": "Upload Profile Image"
+  },
+  "editProfile": {
+    "edit": "Edit",
+    "editDob": "Edit date of birth",
+    "editDobHint": "This can only be changed a few times. Make sure you enter the age of the person using the account.",
+    "editProfile": "Edit Profile",
+    "save": "Save",
+    "name": "Name",
+    "bio": "Bio",
+    "location": "Location",
+    "website": "Website",
+    "birthdate": "Birth Date",
+    "addDob": "Add your date of birth",
+    "switchProfessional": "Switch to Professional"
+  },
+  "profilePage": {
+    "title": "Your Profile"
+  },
+  "post": {
+    "comment": "Comment",
+    "retweet": "Retweet",
+    "like": "Like",
+    "share": "Share"
+  },
+  "tweetbox": {
+    "placeholder": "What's happening?",
+    "uploading": "Uploading Image",
+    "uploaded": "Image Uploaded",
+    "postButton": "Tweet"
+  }
+}

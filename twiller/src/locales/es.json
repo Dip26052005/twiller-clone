@@ -1,0 +1,96 @@
+{
+  "welcome": "Bienvenido a Twiller",
+  "login": "Iniciar sesión",
+  "signup": "Registrarse",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+
+  "home": {
+    "welcomeUser": "¡Bienvenido, {{user}}!",
+    "logout": "Cerrar sesión",
+    "feed": "Inicio",
+    "explore": "Explorar",
+    "notifications": "Notificaciones",
+    "messages": "Mensajes",
+    "lists": "Listas",
+    "bookmarks": "Guardados",
+    "profile": "Perfil",
+    "more": "Más"
+  },
+
+  "sidebar": {
+    "home": "Inicio",
+    "explore": "Explorar",
+    "notifications": "Notificaciones",
+    "messages": "Mensajes",
+    "bookmarks": "Guardados",
+    "lists": "Listas",
+    "profile": "Perfil",
+    "more": "Más",
+    "tweet": "Tuitear",
+    "addAccount": "Agregar una cuenta existente",
+    "logout": "Cerrar sesión"
+  },
+
+  "explore": {
+    "title": "Bienvenido a la página Explorar"
+  },
+  "notification": {
+    "title": "Bienvenido a la página de Notificaciones"
+  },
+  "messages": {
+    "title": "Bienvenido a la página de Mensajes"
+  },
+  "lists": {
+    "title": "Bienvenido a la página de Listas"
+  },
+  "bookmark": {
+    "title": "Bienvenido a la página de Guardados"
+  },
+  "more": {
+    "title": "Bienvenido a la página de Más"
+  },
+  "widgets": {
+    "searchPlaceholder": "Buscar en Twitter",
+    "whatsHappening": "Qué está pasando"
+  },
+  "mainprofile": {
+    "back": "Atrás",
+    "tweets": "Tweets",
+    "editProfile": "Editar perfil",
+    "bio": "Biografía",
+    "location": "Ubicación",
+    "website": "Sitio web",
+    "uploadCover": "Subir imagen de portada",
+    "uploadProfile": "Subir imagen de perfil"
+  },
+  "editProfile": {
+    "edit": "Editar",
+    "editDob": "Editar fecha de nacimiento",
+    "editDobHint": "Esto solo se puede cambiar unas pocas veces. Asegúrese de ingresar la edad del usuario.",
+    "editProfile": "Editar perfil",
+    "save": "Guardar",
+    "name": "Nombre",
+    "bio": "Biografía",
+    "location": "Ubicación",
+    "website": "Sitio web",
+    "birthdate": "Fecha de nacimiento",
+    "addDob": "Agrega tu fecha de nacimiento",
+    "switchProfessional": "Cambiar a Profesional"
+  },
+  "profilePage": {
+    "title": "Tu perfil"
+  },
+  "post": {
+    "comment": "Comentar",
+    "retweet": "Retuitear",
+    "like": "Me gusta",
+    "share": "Compartir"
+  },
+  "tweetbox": {
+    "placeholder": "¿Qué está pasando?",
+    "uploading": "Subiendo imagen",
+    "uploaded": "Imagen subida",
+    "postButton": "Tuitear"
+  }
+}
